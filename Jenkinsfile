@@ -14,3 +14,4 @@ pipeline {
         }
     }
 }
+// test déclenchement automatique Jenkins
